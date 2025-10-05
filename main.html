@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>DAFNA RECORD</title>
+  <style>
+	.title {
+	  background: rgba(0, 0, 0); /* белый полупрозрачный фон */
+	  padding: 10px 20px;                  /* отступы вокруг текста */
+	  border-radius: 8px;                  /* скруглённые углы */
+	  box-shadow: 0 0 5px rgba(0,0,0,0.2); /* лёгкая тень */
+	}
+    body {
+      margin: 0;
+      height: 100vh; /* вся высота окна */
+      display: flex;
+      flex-direction: column;   /* ставим элементы вертикально */
+      justify-content: center;  /* центрируем по вертикали */
+      align-items: center;      /* центрируем по горизонтали */
+      background-image: url("textura_dafna_main.png");
+	  background-repeat: repeat/no-repeat;
+	  background-size: 320px 320px;
+      font-family: sans-serif;
+    }
+
+    h1 {
+      margin-bottom: 20px; /* отступ между заголовком и таблицей */
+      font-size: 32px;
+      color: #00ff1a;
+    }
+
+    table {
+      border-collapse: collapse;
+      text-align: center;
+      font-size: 24px;
+      background: white;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+	  height: 40%;
+	  width: 50%;
+	  table-layout: fixed;   /* фиксируем размеры столбцов */
+	  border-collapse: collapse;
+
+    }
+
+    td {
+      border: 1px solid #ccc;
+      padding: 20px;
+    }
+
+  </style>
+</head>
+<body>
+
+  <h1 class="title">WELLCOME TO DAFNA RED ROAD RECORDS</h1>
+  <h1 class="title">SELECT YOUR LANGUAGE</h1>
+  <table>
+    <tr>
+      <td><a href="main_ru.html"><img height="100%" width="100%" src="RUSSIAN.png"></a></td>
+      <td><a href="main_es.html"><img height="100%" width="100%" src="ESPANIOL2.png"></a></td>
+      <td><a href="main_en.html"><img height="100%" width="100%" src="ENG.png"></a></td>
+	  <td><a href="main_in.html"><img height="100%" width="100%" src="RESPECT.jpeg"></a></td>
+    </tr>
+  </table>
+</body>
+</html>

@@ -1,0 +1,202 @@
+<html lang="ru">
+	<head>
+		<meta charset="utf-8">
+		<title>Dafna Red Road Records</title>
+		<meta name="description" content="ЖОПА ХУЙ">
+		<meta name="author" content="Иван Иванов">
+		<style>
+			#mobileBlock {
+			  display: none; /* по умолчанию скрыт */
+			  background: black;
+			  padding: 20px;
+			}
+			@font-face {
+			  font-family: "MyFont";
+			  src: url("American TextC Regular.ttf") format("truetype");
+			}
+			@font-face {
+			  font-family: "MyFont2";
+			  src: url("a_AntiqueTradyBrk.ttf") format("truetype");
+			}
+			.myFont2 {
+			  font-family: "MyFont2", sans-serif;
+			}
+			.myFont {
+			  font-family: "MyFont", sans-serif;
+			}
+			.container {
+			  display: flex;   /* включаем flex-контейнер */
+			  height: 200px;   /* на всю высоту окна */
+			}
+			.container2 {
+			  display: flex;   /* включаем flex-контейнер */
+			  height: 100vh;   /* на всю высоту окна */
+			}
+			.left {
+			  width: 20%;      /* левая колонка */
+			  background: #666666;
+			  display: flex; 
+			}
+			.right {
+			  width: 80%;      /* правая колонка */
+			  background: #4A4A4A;
+			  display: flex; }
+			.norecord {
+			  width: 5%;      /* правая колонка */
+			  }
+			.panelo {
+			  width: 90%;      /* правая колонка */
+				background-image: url("textura.png");
+				background-repeat: repeat/no-repeat;
+				background-size: 320px 320px;
+			  }
+			.panelo2 {
+			  width: 90%;      /* правая колонка */
+				background-color: #1c1c1c;
+				
+			  }
+			  body {
+			  font-family: 'Inter', sans-serif;
+			  font-size: 26px;          /* Базовый размер, можно 18px для удобства */
+			  line-height: 1.6;         /* Межстрочный интервал */
+			  letter-spacing: 0.2px;    /* Небольшой трекинг для воздуха */
+			  color: #black;              /* Тёмно-серый цвет вместо чисто чёрного */
+			  background-color: black;/* Мягкий фон вместо белого */
+			  -webkit-font-smoothing: antialiased; /* Сглаживание в WebKit */
+			  -moz-osx-font-smoothing: grayscale;  /* Сглаживание в macOS */
+			  
+			}
+			.SUKA {
+				color: #00ff1a;
+				
+			}
+
+			.wrapper {
+			  width: 100%;   /* контейнер шириной 80% окна */
+			  height: 80%;  /* контейнер высотой 80% окна */
+			  display: flex;
+			  justify-content: center;
+			  align-items: center;
+
+			  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+			}
+
+			table {
+			  width: 100%;
+			  height: 100%;
+			  border-collapse: collapse;
+			  table-layout: fixed; /* равномерные ячейки */
+			}
+
+
+			
+
+			td img {
+			  width: 70%;   /* ширина под ячейку */
+			  height: 100%;  /* высота под ячейку */
+			  object-fit: cover; /* сохраняет пропорции, обрезая лишнее */
+			}
+			td {
+			  width: 150px;
+			  height: 200px;
+			  text-align: center;
+			  vertical-align: middle;
+			}
+
+		</style>
+		
+	</head>
+	<body>
+		<div>
+			<div class="container">
+				<div class="left"> 
+					<img id="img1" src="logo.png" alt="лого" width="100%" height="auto" > 
+				</div>
+				
+				<div class="right"> 
+				
+					<img src="head.png" height="100%" alt="Пример изображения" width="100%" id="img2">
+				
+				</div>
+
+			</div>
+			<div class="container2">
+				<div class="left" id="pcBlock">
+					<div class="norecord"></div>
+					<div class="panelo" >
+						
+						
+						<h2>ЧТО У НАС ЕСТЬ?</h2>
+						<ul>
+						  <li><a href="main_ru.html">Начальная страница</a></li>
+						  <li><a href="ALBUMS_RU.html">Дискография</a></li>
+						  <li><a href="#">Дальше не придумал(</a></li>
+						</ul>
+
+						<h2>ЭТО ДЭМО САЙТА СУКА 1.0-demo</h2>
+					</div>
+				</div>
+				<div class="right" id="otherBlock">
+					
+					<div class="norecord"></div>
+					<div class="panelo2">
+					
+					<h1><a href="MENU_RU.html" id="mobileBlock">МЕНЮ<a></h1>
+					
+					<h1 class="myFont" align="center"><span style="color: red;">ДИСКОГРАФИЯ</span></h1>
+					
+					<div class="wrapper">
+						<table>
+						  <tr>
+							<td>
+								<a href="https://uydiizdoma.bandcamp.com/album/--2"><img src="PUTI.png"> 
+								<p><span style="color: red;">Artist - Уйди Из Дома</span></p>
+								<p><span style="color: red;">Album - Путь?...</span></p>
+								<p><span style="color: red;">Genere - Industrial rock, digital hardcore</span></p>
+								<p><span style="color: red;">Price CD - 3€</span></p></a>
+							</td>
+							<td>
+								<a href="https://slepogluhoy.bandcamp.com/album/new-swag"><img src="SWAG.png"> 
+								<p><span style="color: red;">Artist - Слепо Глухой</span></p>
+								<p><span style="color: red;">Album - #NEW SWAG</span></p>
+								<p><span style="color: red;">Genere - plugg, chillwave, new jazz</span></p>
+								<p><span style="color: red;">Price CD - 3€</span></p></a>
+							</td>
+							<td></td>
+							<td></td>
+						  </tr>
+						  <tr>
+							<td></td><td></td><td>s</td><td></td>
+						  </tr>
+						</table>
+					  </div>
+					 <div class="norecord"></div>
+					
+				</div>
+				</div>
+			 </div>
+		</div>
+		<script>
+			function isMobile() {
+				return /Android|iPhone|iPad|iPod|Opera Mini|IEMobile|WPDesktop/i.test(navigator.userAgent);
+			}
+
+			if (isMobile()) {
+			// 1. Удаляем div с id="pcBlock"
+				const pcBlock = document.getElementById("pcBlock");
+				if (pcBlock) {
+					pcBlock.remove();
+				}
+
+				// 2. Меняем CSS у другого блока
+				const otherBlock = document.getElementById("otherBlock");
+				if (otherBlock) {
+					otherBlock.style.width = "100%";
+				}
+
+				const mobileBlock = document.getElementById("mobileBlock");
+				if (mobileBlock) mobileBlock.style.display = "block";
+				}
+		</script>
+	</body>
+</html>

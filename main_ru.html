@@ -1,0 +1,146 @@
+<html lang="ru">
+	<head>
+		<meta charset="utf-8">
+		<title>Dafna Red Road Records</title>
+		<meta name="description" content="ЖОПА ХУЙ">
+		<meta name="author" content="Иван Иванов">
+		<style>
+			#mobileBlock {
+			  display: none; /* по умолчанию скрыт */
+			  background: black;
+			  padding: 20px;
+			}
+			@font-face {
+			  font-family: "MyFont";
+			  src: url("American TextC Regular.ttf") format("truetype");
+			}
+			@font-face {
+			  font-family: "MyFont2";
+			  src: url("a_AntiqueTradyBrk.ttf") format("truetype");
+			}
+			.myFont2 {
+			  font-family: "MyFont2", sans-serif;
+			}
+			.myFont {
+			  font-family: "MyFont", sans-serif;
+			}
+			.container {
+			  display: flex;   /* включаем flex-контейнер */
+			  height: 200px;   /* на всю высоту окна */
+			}
+			.container2 {
+			  display: flex;   /* включаем flex-контейнер */
+			  height: 100vh;   /* на всю высоту окна */
+			}
+			.left {
+			  width: 20%;      /* левая колонка */
+			  background: #666666;
+			  display: flex; 
+			}
+			.right {
+			  width: 80%;      /* правая колонка */
+			  background: #4A4A4A;
+			  display: flex; }
+			.norecord {
+			  width: 5%;      /* правая колонка */
+			  }
+			.panelo {
+			  width: 90%;      /* правая колонка */
+				background-image: url("textura.png");
+				background-repeat: repeat/no-repeat;
+				background-size: 320px 320px;
+			  }
+			.panelo2 {
+			  width: 90%;      /* правая колонка */
+				background-color: #1c1c1c;
+				
+			  }
+			  body {
+			  font-family: 'Inter', sans-serif;
+			  font-size: 26px;          /* Базовый размер, можно 18px для удобства */
+			  line-height: 1.6;         /* Межстрочный интервал */
+			  letter-spacing: 0.2px;    /* Небольшой трекинг для воздуха */
+			  color: #black;              /* Тёмно-серый цвет вместо чисто чёрного */
+			  background-color: black;/* Мягкий фон вместо белого */
+			  -webkit-font-smoothing: antialiased; /* Сглаживание в WebKit */
+			  -moz-osx-font-smoothing: grayscale;  /* Сглаживание в macOS */
+			}
+			.SUKA {
+				color: #00ff1a;
+				
+			}
+			
+		</style>
+		
+	</head>
+	<body>
+		<div>
+			<div class="container">
+				<div class="left"> 
+					<img id="img1" src="logo.png" alt="лого" width="100%" height="auto" > 
+				</div>
+				
+				<div class="right"> 
+				
+					<img src="head.png" height="100%" alt="Пример изображения" width="100%" id="img2">
+				
+				</div>
+
+			</div>
+			<div class="container2">
+				<div class="left" id="pcBlock">
+					<div class="norecord"></div>
+					<div class="panelo" >
+						
+						
+						<h2>ЧТО У НАС ЕСТЬ?</h2>
+						<ul>
+						  <li><a href="main_ru.html">Начальная страница</a></li>
+						  <li><a href="ALBUMS_RU.html">Дискография</a></li>
+						  <li><a href="#">Дальше не придумал(</a></li>
+						</ul>
+
+						<h2>ЭТО ДЭМО САЙТА СУКА 1.0-demo</h2>
+					</div>
+				</div>
+				<div class="right" id="otherBlock">
+					
+					<div class="norecord"></div>
+					<div class="panelo2">
+					
+					<h1><a href="MENU_RU.html" id="mobileBlock">МЕНЮ<a></h1>
+					
+					<h1 class="myFont"><span style="color: red;">Добро Пожаловать</span></h1>
+					<p class="MyFont2" color="red"><span style="color: red;">Мы независемый лэйбл, муз. общество и магазин из Барселоны(это такой город), мы комания артистов которые занимаются НЕНОРМАЛЬНЫМ исскуством, продажой своего товара, и созданием соих безумных эксперементов, восновном мы продаём наши CD пластинки с музыкой, ещё организовываем концерты и распрастроняем музыку, о я такое уже говорил? короче идите нахуй!</span></p>
+					<p class="MyFont2" color="red"><span style="color: red;">Лэйбл работает благодоря Данииле </span><a class="SUKA" href="https://www.instagram.com/dapl.synth/">(Дафна)</a><span style="color: red;">, тоесть мне, я помогаю разнообразным артистам будущи продюсером, музыкантом, менеджнром или даже просто как призводитель их творческой продукции.</span></p>
+					<p class="MyFont2" color="red"><span style="color: red;">Если хотите работать с нами можете отправить ваше творчество или идею ко мне на почту </span><span style="color: yellow;">drrrrecords@gmail.com</span><span style="color: red;">, но не ждите от нас профисеональной поддержки, мы молодые и глупые, в ещё подписывайтесь на мой </span><a class="SUKA" href="https://rateyourmusic.com/~dapl132">rate your music</a><span style="color: red;">, пожалуйста</span></p>
+					
+					
+				</div>
+				</div>
+			 </div>
+		</div>
+		<script>
+			function isMobile() {
+				return /Android|iPhone|iPad|iPod|Opera Mini|IEMobile|WPDesktop/i.test(navigator.userAgent);
+			}
+
+			if (isMobile()) {
+			// 1. Удаляем div с id="pcBlock"
+				const pcBlock = document.getElementById("pcBlock");
+				if (pcBlock) {
+					pcBlock.remove();
+				}
+
+				// 2. Меняем CSS у другого блока
+				const otherBlock = document.getElementById("otherBlock");
+				if (otherBlock) {
+					otherBlock.style.width = "100%";
+				}
+
+				const mobileBlock = document.getElementById("mobileBlock");
+				if (mobileBlock) mobileBlock.style.display = "block";
+				}
+		</script>
+	</body>
+</html>
